@@ -11,7 +11,7 @@ Bộ mã dùng để làm sạch dữ liệu, huấn luyện mô hình dự báo
 
 ## Dashboard Power BI
 
-Mở [Dashboard Nhom 10 - CD4_v2.pbix](Dashboard%20Nhom%2010%20-%20CD4_v2.pbix) trong Power BI Desktop. Tệp V2 gồm trang tổng quan và trang Rủi ro và Lift. Trên trang tổng quan, có thể thay đổi ngân sách, tỷ lệ cứu được và chi phí ưu đãi mỗi khách để xem các kịch bản.
+Mở [Dashboard Nhom 10 - CD4.pbix](Dashboard%20Nhom%2010%20-%20CD4.pbix) trong Power BI Desktop. Dashboard gồm trang tổng quan và trang Rủi ro và Lift. Trên trang tổng quan, có thể thay đổi ngân sách, tỷ lệ cứu được và chi phí ưu đãi mỗi khách để xem các kịch bản.
 
 ## Chạy lại báo cáo
 
