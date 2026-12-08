@@ -9,6 +9,10 @@ Bộ mã dùng để làm sạch dữ liệu, huấn luyện mô hình dự báo
 | `tinh_lai_so_lieu.py` | Tính bảng số liệu, độ nhạy, công suất thử nghiệm và tạo biểu đồ của báo cáo. |
 | `kiem_tra_ket_qua.py` | Đối chiếu dữ liệu và tính ba kịch bản đã trình bày trong bảng Power BI. |
 
+## Dashboard Power BI
+
+Mở [Dashboard Nhom 10 - CD4_v2.pbix](Dashboard%20Nhom%2010%20-%20CD4_v2.pbix) trong Power BI Desktop. Tệp V2 gồm trang tổng quan và trang Rủi ro và Lift. Trên trang tổng quan, có thể thay đổi ngân sách, tỷ lệ cứu được và chi phí ưu đãi mỗi khách để xem các kịch bản.
+
 ## Chạy lại báo cáo
 
 Dùng Python 3.13 và mở dòng lệnh trong thư mục kho. Lấy hai tệp đầu vào từ bộ nộp của nhóm rồi đặt cạnh mã nguồn với đúng tên sau.
